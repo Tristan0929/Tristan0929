@@ -2,7 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDE8D0,50:F7B267,100:F28444&height=180&section=header&text=Tristan%20%C2%B7%20Orange%20Farmer&fontSize=34&fontColor=4A2C18&fontAlignY=38&desc=FDU%20History%20Student%20%C2%B7%20Vibe%20Coder%20%C2%B7%20Tending%20a%20Quiet%20Digital%20Orchard&descSize=14&descAlignY=58" width="100%" />
 
+<a href="https://github.com/Tristan0929">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=peach" width="65%" alt="Daily Quote" />
+</a>
+
 </div>
+
+---
 
 ### 🪑 At the Desk & In the Orchard
 
@@ -53,11 +59,3 @@
     </td>
   </tr>
 </table>
-
----
-
-<div align="center">
-
-[![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=peach)](https://github.com/Tristan0929)
-
-</div>
