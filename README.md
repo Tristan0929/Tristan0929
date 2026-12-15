@@ -1,6 +1,7 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:FDE8D0,50:F7B267,100:F28444&height=120&section=header&text=Tristan%20%C2%B7%20Orange%20Farmer&fontSize=28&fontColor=4A2C18&fontFamily=Courier%20New&fontAlignY=42&desc=FDU%20History%20Student%20%C2%B7%20Vibe%20Coder%20%C2%B7%20Tending%20a%20Quiet%20Digital%20Orchard&descSize=13&descAlignY=68" width="100%" /><br/>
-<a href="https://github.com/Tristan0929"><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=peach" width="48%" alt="Daily Quote" /></a>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:FFE5B4,50:FFAD60,100:FF8C42&height=115&section=header&text=%F0%9F%8D%8A%20Tristan%20%C2%B7%20Orange%20Farmer%20%F0%9F%8C%B1&fontSize=28&fontColor=4A2511&fontFamily=Comic%20Sans%20MS&fontAlignY=43&desc=FDU%20History%20Student%20%E2%9C%A6%20Vibe%20Coder%20%E2%9C%A6%20Tending%20a%20Quiet%20Digital%20Orchard&descSize=13&descAlignY=70" width="100%" />
+
+<img src="./assets/quote.svg" width="520" alt="Daily Typewriter Quote" />
 </div>
 
 ---
