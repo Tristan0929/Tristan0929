@@ -1,39 +1,63 @@
 <div align="center">
 
-# 🍊 Tristan · Orange Farmer
-
-*History Student at Fudan University · Vibe Coder · Tending a quiet digital orchard*
-
-[![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=paper)](https://github.com/Tristan0929)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDE8D0,50:F7B267,100:F28444&height=180&section=header&text=Tristan%20%C2%B7%20Orange%20Farmer&fontSize=34&fontColor=4A2C18&fontAlignY=38&desc=FDU%20History%20Student%20%C2%B7%20Vibe%20Coder%20%C2%B7%20Tending%20a%20Quiet%20Digital%20Orchard&descSize=14&descAlignY=58" width="100%" />
 
 </div>
 
----
+### 🪑 At the Desk & In the Orchard
 
-### 🌱 About Me
-
-Hi, I'm **Tristan**—an undergraduate history student at **Fudan University**, currently exploring **19th–20th century Latin American history**, particularly the binary tension between *"civilization" and "barbarism"*, positivist modernization, and the histories of resistance and internal confrontation across the region.
-
-Outside the archives, I go by **Orange** on the ultimate frisbee field, tend **Orange Farm** in *Stardew Valley*, and dream of a slow, simple life spent growing things and harvesting what I plant. On the web, I enjoy **vibe coding** small, warm, and practical tools—turning quiet ideas into living digital artifacts.
-
----
-
-### 🏡 Digital Orchard & Selected Works
-
-#### 🍊 [Always (`alwayshare.live`)](https://alwayshare.live) · *PWA Shared & Private Journal*
-> A quiet corner away from noisy social feeds—built for couples and close companions to keep everyday moments without performing for an algorithm.
-- **Keep & Share**: Daily logs, a shared photo album, footprint maps, whispers (*notes saved privately until you're ready to share*), and a completely private vault.
-- **Life Together**: Shared expense tracking, anniversaries, bucket lists, "firsts" together, and cycle tracking.
-- **Yours Forever**: Rich themes and polished multi-column **PDF**, **HTML**, and **Markdown** exports—so even if you ever stop writing, your memories stay with you as a keepsake booklet. Privacy-first and account-bound, offered at a symbolic ¥5.2/month solely to sustain server costs.
-
-#### 📚 [Fudan_iCourse_Capture](https://github.com/Tristan0929/Fudan_iCourse_Capture) · *Lecture Archiver & Study Exporter*
-> Personal workflow for capturing Fudan iCourse lecture transcripts, generating structured summaries, and exporting clean Markdown or Cornell-style note-taking PDFs.
-
-#### 🌿 [learning-log](https://github.com/Tristan0929/learning-log) · *Field Notes in History, Python & AI*
-> Ongoing reading notes, exercises, and small experiments across modern Latin American history, Python (FishC), and AI workflows.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>📜 In the Archives</b><br/><br/>
+      Undergraduate history student at <b>Fudan University</b>, studying <b>19th–20th century Latin American history</b>—tracing the binary tension between <i>"civilization"</i> and <i>"barbarism,"</i> positivist modernization, and revolutionary resistance.
+    </td>
+    <td width="50%" valign="top">
+      <b>🍊 On Orange Farm</b><br/><br/>
+      Known as <b>Orange</b> on the ultimate frisbee field and tending <b>Orange Farm</b> in <i>Stardew Valley</i>. Dreaming of a slow life spent planting things, harvesting what grows, and <b>vibe coding</b> small, warm tools on the web.
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📬 Guestbook
+### 🏡 Orchard Plots · Selected Works
 
-Whether you're passing by for history, *Stardew Valley*, frisbee, or a piece of software—feel free to leave a note in the **[Guestbook / Feedback Board](https://github.com/Tristan0929/Tristan0929/issues/new)**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🍊 <a href="https://alwayshare.live">Always</a> <code>alwayshare.live</code></h4>
+      <i>A quiet PWA corner for couples & close companions—away from noisy social feeds.</i><br/><br/>
+      Daily logs, shared albums, footprint maps, whispers, anniversaries, shared expenses, cycle tracking, and keepsake multi-column <b>PDF / HTML / MD</b> exports.
+      <details>
+        <summary><sub>More about Always</sub></summary>
+        <p><sub>Includes a private vault that can later be shared as a whisper, rich themes, and privacy-first account binding—offered at ¥5.2/month solely to cover server costs.</sub></p>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📚 <a href="https://github.com/Tristan0929/Fudan_iCourse_Capture">Fudan_iCourse_Capture</a></h4>
+      <i>Lecture archiver & study handout exporter for Fudan iCourse.</i><br/><br/>
+      Captures course transcripts, generates structured AI summaries, and exports clean Markdown or Cornell-style note-taking PDFs.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌿 <a href="https://github.com/Tristan0929/learning-log">learning-log</a></h4>
+      <i>Field notes across History, Python & AI.</i><br/><br/>
+      Ongoing reading reflections on modern Latin America, Python exercises (FishC), and small vibe-coding experiments.
+    </td>
+    <td width="50%" valign="top">
+      <h4>📬 <a href="https://github.com/Tristan0929/Tristan0929/issues/new">The Orchard Guestbook</a></h4>
+      <i>Leave a note on the wooden fence.</i><br/><br/>
+      Passing by for history, <i>Stardew Valley</i>, frisbee, or software ideas? Open an issue anytime to say hello.
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+[![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=peach)](https://github.com/Tristan0929)
+
+</div>
