@@ -28,7 +28,7 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h4>🌳 <a href="https://github.com/Tristan0929/orange-farm">Orange Farm</a></h4>
+      <h4>🌳 <a href="https://orange-farm.tj0009.workers.dev/">Orange Farm</a> <code>orange-farm.tj0009.workers.dev</code> · <a href="https://github.com/Tristan0929/orange-farm">Repo</a></h4>
       <i>My interactive digital orchard &amp; personal website—part virtual garden, part illustrated reading room, part study desk.</i><br/><br/>
       Step through the farm gate to receive a sequential visitor number, plant a real-time 60-day orange tree in a shared orchard, chat with an 8-outfit AI monkey mascot (<b>Ask Orange</b>), explore book/film reviews &amp; oil-painting sketches, and spin a retro vinyl playlist.
       <details>
