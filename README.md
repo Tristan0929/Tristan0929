@@ -27,6 +27,17 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4>🌳 <a href="https://github.com/Tristan0929/orange-farm">Orange Farm</a></h4>
+      <i>My interactive digital orchard &amp; personal website—part virtual garden, part illustrated reading room, part study desk.</i><br/><br/>
+      Step through the farm gate to receive a sequential visitor number, plant a real-time 60-day orange tree in a shared orchard, chat with an 8-outfit AI monkey mascot (<b>Ask Orange</b>), explore book/film reviews &amp; oil-painting sketches, and spin a retro vinyl playlist.
+      <details>
+        <summary><sub>Highlights &amp; Stack</sub></summary>
+        <p><sub>Built with vanilla HTML/CSS/JS on <b>Cloudflare Workers Static Assets</b>, <b>KV</b>, and <b>DeepSeek</b>—featuring real-time day/night orchard skies, draggable 0–60 day growth previews, progressive thumbnails with a full-res Lightbox, textured-paper Markdown readers with a floating TOC, and a Digital Study Desk.</sub></p>
+      </details>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🍊 <a href="https://alwayshare.live">Always</a> <code>alwayshare.live</code></h4>
       <i>A quiet PWA corner for couples & close companions—away from noisy social feeds.</i><br/><br/>
