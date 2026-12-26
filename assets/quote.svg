@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="92" viewBox="0 0 560 92">
-  <rect x="1" y="1" width="558" height="90" rx="12" ry="12" fill="#FFFBF5" stroke="#F2A65A" stroke-width="1.5" stroke-dasharray="5,3"/>
-  <rect x="8" y="14" width="4" height="64" rx="2" fill="#F28444"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="114" viewBox="0 0 560 114">
+  <rect x="1" y="1" width="558" height="112" rx="12" ry="12" fill="#FFFBF5" stroke="#F2A65A" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <rect x="8" y="14" width="4" height="86" rx="2" fill="#F28444"/>
   <text x="534" y="22" font-size="13" text-anchor="end">🍊</text>
-  <text x="32" y="34" font-family="Courier New, Courier, monospace" font-size="13.5" fill="#3B2314">“Your setback is just a setup for a comeback.”</text>
-  <text x="534" y="72" font-family="Courier New, Courier, monospace" font-size="12" font-style="italic" fill="#9C5A2B" text-anchor="end">— Steve Harvey</text>
+  <text x="32" y="34" font-family="Courier New, Courier, monospace" font-size="13.5" fill="#3B2314">“The biggest room in the world is the room for</text><text x="32" y="56" font-family="Courier New, Courier, monospace" font-size="13.5" fill="#3B2314">improvement.”</text>
+  <text x="534" y="94" font-family="Courier New, Courier, monospace" font-size="12" font-style="italic" fill="#9C5A2B" text-anchor="end">— Unknown</text>
 </svg>
