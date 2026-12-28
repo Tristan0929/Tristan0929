@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="114" viewBox="0 0 560 114">
-  <rect x="1" y="1" width="558" height="112" rx="12" ry="12" fill="#FFFBF5" stroke="#F2A65A" stroke-width="1.5" stroke-dasharray="5,3"/>
-  <rect x="8" y="14" width="4" height="86" rx="2" fill="#F28444"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="136" viewBox="0 0 560 136">
+  <rect x="1" y="1" width="558" height="134" rx="12" ry="12" fill="#FFFBF5" stroke="#F2A65A" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <rect x="8" y="14" width="4" height="108" rx="2" fill="#F28444"/>
   <text x="534" y="22" font-size="13" text-anchor="end">🍊</text>
-  <text x="32" y="34" font-family="Courier New, Courier, monospace" font-size="13.5" fill="#3B2314">“Respect was invented to cover the empty place where</text><text x="32" y="56" font-family="Courier New, Courier, monospace" font-size="13.5" fill="#3B2314">love should be.”</text>
-  <text x="534" y="94" font-family="Courier New, Courier, monospace" font-size="12" font-style="italic" fill="#9C5A2B" text-anchor="end">— Leo Tolstoy</text>
+  <text x="32" y="34" font-family="Courier New, Courier, monospace" font-size="13.5" fill="#3B2314">“An approximate answer to the right question is worth a</text><text x="32" y="56" font-family="Courier New, Courier, monospace" font-size="13.5" fill="#3B2314">great deal more than a precise answer to the wrong</text><text x="32" y="78" font-family="Courier New, Courier, monospace" font-size="13.5" fill="#3B2314">question.”</text>
+  <text x="534" y="116" font-family="Courier New, Courier, monospace" font-size="12" font-style="italic" fill="#9C5A2B" text-anchor="end">— John Tukey</text>
 </svg>
